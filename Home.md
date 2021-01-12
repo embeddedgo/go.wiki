@@ -8,6 +8,6 @@ The Embedded Go compiler is the [reference Go compiler](https://golang.org) with
 
 Embedded Go compiler supports three additional GOOS/GOARCH targets: noos/thumb, noos/riscv64, linux/thumb.
 
-*noos/thumb* is intended for 32-bit ARM microcontrolers (ARMv7-M, ARMv8-M ISA). *noos/riscv* is intended for 64-bit RISCV systems-on-chip (SOCs). *linux/thumb* was created mainly to facilitate testing GOARCH=thumb but can be used in place of *linux/arm* to produce smaller binaries for all systems that support Thumb2 ISA (almost all ARMv7-A and ARMv8-A based SOCs).
+*noos/thumb* is intended for 32-bit ARM microcontrolers (ARMv7-M, ARMv8-M ISA). *noos/riscv* is intended for 64-bit RISCV systems-on-chip (SOCs). *linux/thumb* was created mainly to facilitate testing GOARCH=thumb but can be used in place of *linux/arm* to produce smaller binaries for all systems that support Thumb2 ISA (almost all ARMv7-A and ARMv8-A CPUs).
 
 To support embedded programming there are some additional packages in the standard library, all placed in *embedded* directory (do not confuse with *embed* which was introduced later and is for embedding files).
